@@ -1,5 +1,7 @@
 # squally-mcp
 
+[![squallydev-admin/squally-mcp MCP server](https://glama.ai/mcp/servers/squallydev-admin/squally-mcp/badges/score.svg)](https://glama.ai/mcp/servers/squallydev-admin/squally-mcp)
+
 A local [MCP](https://modelcontextprotocol.io) server that lets a coding agent
 read your [Squally](https://app.squally.dev/sign-up?src=mcp) data: which runs happened, how
 stable each test is, and why a particular test failed.
