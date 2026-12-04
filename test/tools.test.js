@@ -634,9 +634,15 @@ test("the whole tool list is digest-pinned - a silent reword fails here", () => 
   // squally-list-errors' errors gain displayTitle (the app's title) and kind,
   // both required. Ours: one sentence in squally-list-errors' description -
   // name an error by displayTitle and its kind, title is the older spelling.
+  //
+  // 8e20edf2d75d5ff0 -> 15d4ad7eec2358b2 (04.12.2026). Re-vendored: API
+  // 1.0.0-beta.20, additive 2026-11-27 - cancellation.source documents "ci"
+  // (a pipeline cancelled in GitLab) in squally-find-run's and
+  // squally-get-run's output schemas. Description only; drift.test.js had been
+  // red on main since c96cd54 for exactly this.
   assert.equal(
     digest(toolList()),
-    "8e20edf2d75d5ff0",
+    "15d4ad7eec2358b2",
     "the tool list changed. If that was intended (a re-vendored OpenAPI document, " +
       "a reworded description), update this digest in the same commit.",
   );

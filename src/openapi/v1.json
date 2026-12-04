@@ -5386,7 +5386,7 @@
                       "type": "object",
                       "properties": {
                         "source": {
-                          "description": "Where the cancel came from: \"reporter\" (Playwright was interrupted - a cancelled CI job, a Ctrl-C - and the reporter said so), \"cli\" or \"user\" (the dashboard). A plain string, not a closed set: new sources may be added. null only for a cancel recorded without a source, which Squally never writes.",
+                          "description": "Where the cancel came from: \"reporter\" (Playwright was interrupted - a cancelled CI job, a Ctrl-C - and the reporter said so), \"cli\", \"user\" (the dashboard) or \"ci\" (the pipeline was cancelled in GitLab, since 2026-11-27). A plain string, not a closed set: new sources may be added. null only for a cancel recorded without a source, which Squally never writes.",
                           "type": [
                             "string",
                             "null"
@@ -5709,7 +5709,7 @@
                     "type": "object",
                     "properties": {
                       "source": {
-                        "description": "Where the cancel came from: \"reporter\" (Playwright was interrupted - a cancelled CI job, a Ctrl-C - and the reporter said so), \"cli\" or \"user\" (the dashboard). A plain string, not a closed set: new sources may be added. null only for a cancel recorded without a source, which Squally never writes.",
+                        "description": "Where the cancel came from: \"reporter\" (Playwright was interrupted - a cancelled CI job, a Ctrl-C - and the reporter said so), \"cli\", \"user\" (the dashboard) or \"ci\" (the pipeline was cancelled in GitLab, since 2026-11-27). A plain string, not a closed set: new sources may be added. null only for a cancel recorded without a source, which Squally never writes.",
                         "type": [
                           "string",
                           "null"
