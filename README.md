@@ -17,7 +17,7 @@ writes, and every tool is annotated `readOnlyHint: true`, so a client can run
 them without asking you to confirm each one.
 
 It also cannot reach past your own organization: the key is scoped to one
-organization, and scoping, plan checks and secret exclusion are all enforced
+organization, and scoping, access checks and secret exclusion are all enforced
 by the API, not by this client.
 
 ## What an agent can see
@@ -52,8 +52,7 @@ Read keys → *Create read key*. It is shown once. It is not the same thing as t
 project ingest key your Playwright reporter uses — this server refuses that one
 by name.
 
-Requires **Node 22 or newer**. Read keys are available from the **Standard**
-plan.
+Requires **Node 22 or newer**.
 
 ### Claude Code
 

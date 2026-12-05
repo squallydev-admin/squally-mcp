@@ -640,9 +640,17 @@ test("the whole tool list is digest-pinned - a silent reword fails here", () => 
   // (a pipeline cancelled in GitLab) in squally-find-run's and
   // squally-get-run's output schemas. Description only; drift.test.js had been
   // red on main since c96cd54 for exactly this.
+  //
+  // 15d4ad7eec2358b2 -> 46b688bc66cf8e4d (05.12.2026). Re-vendored: API
+  // 1.0.0-beta.20, text only 2026-12-05 (squally-app #248) - the days
+  // parameter's description ("the organization's retention
+  // (settings.retentionDays)" instead of the plans and their days) on
+  // squally-find-run, squally-get-test-metrics, squally-list-tests and
+  // squally-list-errors, and "the retention" in squally-list-errors'
+  // firstSeen. No plan names. Description only.
   assert.equal(
     digest(toolList()),
-    "15d4ad7eec2358b2",
+    "46b688bc66cf8e4d",
     "the tool list changed. If that was intended (a re-vendored OpenAPI document, " +
       "a reworded description), update this digest in the same commit.",
   );

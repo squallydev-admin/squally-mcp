@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.11.2 — no plan names (unreleased)
+
+No tool or behaviour change; works with the read API 1.0.0-beta.19 and
+1.0.0-beta.20.
+
+### Changed
+
+- The vendored document is the read API 1.0.0-beta.20 as of its text-only
+  change of 2026-12-05: the `days` parameter of `squally-find-run`,
+  `squally-get-test-metrics`, `squally-list-tests` and `squally-list-errors`
+  says it must not exceed the organization's retention
+  (`settings.retentionDays`) instead of listing plans, and `tier_too_low`
+  now tells the agent to contact support@squally.dev instead of naming a
+  plan to upgrade to.
+- The README no longer names a plan for read keys.
+
 ## 0.11.1 — vendored read API 1.0.0-beta.20
 
 No tool or behaviour change; works with the read API 1.0.0-beta.19 and
