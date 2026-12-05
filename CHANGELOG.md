@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.11.2 — no plan names (unreleased)
+## 0.11.2 — no plan names
 
 No tool or behaviour change; works with the read API 1.0.0-beta.19 and
 1.0.0-beta.20.
